@@ -1,0 +1,2 @@
+Dodata je mogucnost da korisnik bira solju u koju je pala svetla kuglica, kada izabere bilo koju solju ona ce se pomeriti do coveka.
+Plan za sledecu nedelju: Reakcija coveka kad proba to sto je u solji koja je izabrana
