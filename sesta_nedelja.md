@@ -1,0 +1,2 @@
+Dodate poslednje izmene, reakcija coveka na to sto je popio iz solje, ako je prava solja izabrana covek se nasmeje, ako ne onda padne u nesvest. Dodata je i stolica i cajnik i jos neka kretanja kamere
+![](https://github.com/MATF-RG19/RG98-odaberi-dobru--olju/blob/master/slike/slika5_nedelja6.png)
